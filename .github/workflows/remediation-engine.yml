@@ -14,4 +14,4 @@ concurrency:
 
 jobs:
   remediation-engine:
-    uses: manicho/remediation-engine/.github/workflows/remediation.yml@9292aae7e4674fc294c82c31a9b2071e7373dfe4
+    uses: manicho/remediation-engine/.github/workflows/remediation.yml@214062b10d8f9986af294bc087c7e9d00b757f4d
