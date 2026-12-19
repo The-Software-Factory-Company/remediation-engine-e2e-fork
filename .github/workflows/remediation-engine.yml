@@ -14,4 +14,7 @@ concurrency:
 
 jobs:
   remediation-engine:
-    uses: manicho/remediation-engine/.github/workflows/remediation.yml@214062b10d8f9986af294bc087c7e9d00b757f4d
+    uses: manicho/remediation-engine/.github/workflows/remediation.yml@061733b5253a2d33ceb3b5e4640d967c159f788e
+    secrets:
+      # Scenario S4 runs without the key. A real repository passes the secret unconditionally.
+      anthropic-api-key: ${{ !startsWith(github.head_ref, 'e2e/s4-') && secrets.ANTHROPIC_API_KEY || '' }}
