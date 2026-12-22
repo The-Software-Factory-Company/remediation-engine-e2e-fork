@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   remediation-engine:
-    uses: manicho/remediation-engine/.github/workflows/remediation.yml@dcddfd9a4498cafeecbc2561f467c40f9eadbb19
+    uses: manicho/remediation-engine/.github/workflows/remediation.yml@57258cb559a4e31878260bdb9c7267865b5b6c2b
     secrets:
       # S4 runs without the key and S17 with one the provider rejects. A real repository passes the
       # secret unconditionally.
